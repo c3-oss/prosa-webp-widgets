@@ -16,6 +16,7 @@ It is, in spirit, [`lastfm-webp-widgets`][lastfm] for AI-agent usage analytics
 instead of music: low information density, hierarchy carried by type and color,
 no live server required to render.
 
+
 ## Widgets
 
 Every card is a rounded, GitHub-themed panel with embedded Roboto, rendered at
@@ -72,6 +73,7 @@ with the agents that delegate the most.
   <img src=".github/assets/delegation.webp" width="800" alt="Delegation widget">
 </picture>
 
+
 ## Quick start
 
 Preview with mock data — deterministic, no prosa server needed:
@@ -126,6 +128,7 @@ reader's theme:
 </picture>
 ```
 
+
 ## Install
 
 - **Prebuilt binaries** for linux/darwin × amd64/arm64 are attached to each
@@ -133,6 +136,7 @@ reader's theme:
 - **Docker** images are published to the GitHub Container Registry as
   `ghcr.io/c3-oss/prosa-webp-widgets` (multi-arch).
 - **From source** with [devbox][devbox] and [just][just] (see below).
+
 
 ## Development
 
@@ -145,6 +149,20 @@ just build
 `AGENTS.md` is the canonical guide — conventions, layout, recipes, hooks, and
 what is intentionally not here.
 
+
+## Documentation map
+
+[Documentation index](docs/README.md)
+
+- [Compare the five cards](#widgets)
+- [Install the renderer](#install)
+- [Render from prosa](#render-from-prosa)
+- [Upload to S3](#upload-to-s3)
+- [Embed cards on GitHub](#embed-in-a-profile-readme)
+
+For repository conventions and local checks, see [`AGENTS.md`](AGENTS.md).
+
+
 ## License
 
 To the extent possible under law, [Caian Ertl][me] has waived __all copyright
@@ -155,13 +173,13 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [prosa]: https://github.com/c3-oss/prosa
-[lastfm]: https://github.com/caian-org/lastfm-webp-widgets
+[lastfm]: https://github.com/c3-oss/lastfm-webp-widgets
 [devbox]: https://www.jetify.com/devbox
 [just]: https://github.com/casey/just
 [me]: https://github.com/upsetbit
 [kopimi]: https://kopimi.com
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 
 [ci-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/prosa-webp-widgets/ci.yml?label=ci&logo=github&style=flat-square
 [ci-url]: https://github.com/c3-oss/prosa-webp-widgets/actions/workflows/ci.yml
